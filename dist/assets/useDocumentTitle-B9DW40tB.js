@@ -1,0 +1,1 @@
+import{f as e,m as t}from"./jsx-runtime-DgKaVV9X.js";var n=t(e(),1),r=e=>{(0,n.useEffect)(()=>{document.title=`${e}`},[e])};export{r as t};
